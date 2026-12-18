@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إنشاء حساب</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>إنشاء حساب</h1>
+  <p class="sub">املا البيانات دي وابدأ</p>
+  <form action="#" method="post">
+    <label>الاسم بالكامل
+      <input type="text" name="name" required autocomplete="name">
+    </label>
+    <label>الإيميل
+      <input type="email" name="email" placeholder="name@example.com" required autocomplete="email">
+    </label>
+    <label>رقم الموبايل
+      <input type="tel" name="phone" pattern="01[0-9]{9}" title="رقم موبايل مصري من 11 رقم" placeholder="01XXXXXXXXX" required autocomplete="tel">
+    </label>
+    <label>كلمة السر
+      <input type="password" name="password" minlength="8" placeholder="8 حروف على الأقل" required autocomplete="new-password">
+    </label>
+    <label>تأكيد كلمة السر
+      <input type="password" name="confirm" minlength="8" required autocomplete="new-password">
+    </label>
+    <label class="show"><input type="checkbox" name="terms" required> موافق على الشروط والأحكام</label>
+    <button type="submit">سجّل</button>
+  </form>
+  <p class="alt">عندك حساب؟ <a href="index.html">سجّل دخول</a></p>
+</main>
+</body>
+</html>
